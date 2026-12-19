@@ -1,0 +1,6 @@
+{
+  "name": "Sunbreak — Arcade Game & HTML Builder",
+  "description": "Play Sunbreak, a polished brick-breaker arcade game, copy or download the complete standalone single-file HTML code, and publish it online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
